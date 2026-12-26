@@ -25,9 +25,10 @@ h1{margin:clamp(12px,3svh,34px) auto 0;width:min(400px,66vw,58svh)}
 h1 img{width:100%}
 @media(min-width:861px){h1{margin-left:max(5vw,calc(50vw - 580px))}header{background-position:72% 48%}nav{justify-content:flex-start;padding-inline:max(5vw,calc(50vw - 580px))}}
 
-.btn{display:inline-block;background:var(--gold);color:var(--ink);font-size:30px;line-height:1.1;padding:13px 26px 15px;text-decoration:none;box-shadow:0 5px 0 #a8720f;border-radius:4px}
+.btn{display:inline-block;border:0;background:var(--gold);color:var(--ink);font-size:30px;line-height:1.1;padding:13px 26px 15px;text-decoration:none;box-shadow:0 5px 0 #a8720f;border-radius:4px}
 .btn:hover{background:#ffd76a}
 .btn:active{transform:translateY(4px);box-shadow:0 1px 0 #a8720f}
+.btn:disabled{background:#56675c;color:#dfe6da;box-shadow:0 5px 0 #38463d;transform:none;cursor:not-allowed}
 .intro{padding-block:clamp(26px,4vw,44px)}
 .intro .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 56px;align-items:center}
 .intro h2{margin-bottom:8px}
