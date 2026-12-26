@@ -23,7 +23,7 @@ nav a{text-decoration:none;min-height:44px;display:grid;place-items:center}
 nav a:hover{color:var(--gold)}
 h1{margin:clamp(12px,3svh,34px) auto 0;width:min(400px,66vw,58svh)}
 h1 img{width:100%}
-@media(min-width:861px){h1{margin-left:max(5vw,calc(50vw - 580px))}nav{justify-content:flex-start;padding-inline:max(5vw,calc(50vw - 580px))}}
+@media(min-width:861px){h1{margin-left:max(5vw,calc(50vw - 580px))}header{background-position:72% 48%}nav{justify-content:flex-start;padding-inline:max(5vw,calc(50vw - 580px))}}
 
 .btn{display:inline-block;background:var(--gold);color:var(--ink);font-size:30px;line-height:1.1;padding:13px 26px 15px;text-decoration:none;box-shadow:0 5px 0 #a8720f;border-radius:4px}
 .btn:hover{background:#ffd76a}
