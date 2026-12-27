@@ -31,6 +31,7 @@ h1 img{width:100%}
 .btn:disabled{background:#56675c;color:#dfe6da;box-shadow:0 5px 0 #38463d;transform:none;cursor:not-allowed}
 .intro{padding-block:clamp(26px,4vw,44px)}
 .intro .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 56px;align-items:center}
+.go p{max-width:300px}
 .intro h2{margin-bottom:8px}
 .go p{margin-top:12px;font-size:15px;color:#cfdccb}
 
