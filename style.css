@@ -77,6 +77,14 @@ dd{margin:4px 0 0;max-width:46ch;font-weight:600}
 .story .in{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:14px 48px}
 .txt{display:grid;gap:16px;font-size:19px}
 
+.help{background:#1d3327}
+.help .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:28px 64px}
+.help .btn{margin-top:20px}
+.help ol{margin:16px 0;padding:0;list-style:none;counter-reset:n;display:grid;gap:16px}
+.help li{counter-increment:n;position:relative;padding-left:46px}
+.help li::before{content:counter(n);position:absolute;left:0;top:-3px;font:400 40px/1 "Jersey 20",Nunito,sans-serif;color:var(--gold)}
+.help b{display:block;font:400 26px/1.1 "Jersey 20",Nunito,sans-serif;color:#fff}
+
 .ask{background:#141c3a}
 .qa{display:grid;gap:6px;margin-top:20px}
 details{background:#1f2950;border-radius:4px}
@@ -90,7 +98,7 @@ footer .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 4
 footer a{color:var(--teal);white-space:nowrap}
 
 @media(max-width:860px){
-  .intro .in,.pick,.story .in,footer .in{grid-template-columns:minmax(0,1fr)}
+  .intro .in,.pick,.story .in,.help .in,footer .in{grid-template-columns:minmax(0,1fr)}
   .row{grid-template-columns:repeat(4,minmax(0,1fr))}
   .stage{min-height:320px}
 }
