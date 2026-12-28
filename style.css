@@ -41,6 +41,7 @@ h1 img{width:100%}
 .shot{border:8px solid #101c15;border-bottom:0;border-radius:26px 26px 0 0;height:clamp(380px,42vw,500px);overflow:hidden;margin-bottom:20px;box-shadow:0 8px 0 #101c15}
 .shot img{width:100%;height:100%;object-fit:cover;object-position:top}
 .how li:last-child .shot img{object-position:bottom}
+.how .btn{margin-top:36px}
 
 .heroes{background:var(--dusk)}
 .pick{margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,48px)}
@@ -105,6 +106,13 @@ footer a{color:var(--teal);white-space:nowrap}
   .stage{min-height:320px}
 }
 @media(max-width:640px){
+  /* the play button has to be on the first screen, also under the bars of an in-app browser */
+  header{height:clamp(236px,100svh - 316px,760px)}
+  h1{margin-top:10px;width:min(66vw,31svh)}
+  .intro{padding-block:20px 30px}
+  .intro .in{gap:16px}
+  .intro h2{font-size:clamp(30px,9.2vw,40px)}
+  .intro p{line-height:1.5}
   nav{font-size:clamp(16px,4.7vw,20px);gap:0 clamp(9px,2.8vw,16px);padding:2px 6px;flex-wrap:nowrap}
   nav i{display:none}
   .how ol{grid-template-columns:minmax(0,1fr);gap:36px}

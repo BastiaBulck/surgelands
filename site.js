@@ -35,6 +35,9 @@ $('hit').onclick=()=>{
     timer=setTimeout(()=>{ s.style.backgroundImage=pic(hero[0],form,'idle'); },1100); };
   im.src=src.slice(4,-1);
 };
-$('acts').innerHTML=ACTS.map(a=>`<h3>${a[0]}</h3><div class="row">${a[1].map(t=>`<div class="t"><span class="spr px" style="background-image:url(anim/${t[0]}.webp)"></span><b>${t[1]}</b>${t[2]}</div>`).join('')}</div>`).join('');
+$('acts').innerHTML=ACTS.map(a=>`<h3>${a[0]}</h3><div class="row">${a[1].map(t=>`<div class="t"><span class="spr px" data-bg="anim/${t[0]}.webp"></span><b>${t[1]}</b>${t[2]}</div>`).join('')}</div>`).join('');
+// titans are far down the page: fetch each picture only when it comes near
+const near=new IntersectionObserver(l=>l.forEach(e=>{ if(!e.isIntersecting) return; near.unobserve(e.target); e.target.style.backgroundImage=`url(${e.target.dataset.bg})`; }),{rootMargin:'600px'});
+document.querySelectorAll('[data-bg]').forEach(e=>near.observe(e));
 show();
 }
