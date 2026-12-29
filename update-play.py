@@ -24,8 +24,8 @@ CHANGES = [
     ('Er is geen account, geen reclame en geen volgsoftware.', 'Er is geen account en geen reclame.'),
     ("'pv.web':'The game runs on GitHub Pages.", "'pv.web':'We count visits with Cloudflare Web Analytics: the page, country, device type and the site you came from. It uses no cookies. To see where new players stop, we count four moments of a new game the same way: started, won the first fight, won room 5 and won room 10. We only see totals, not who it was. It never gets your sport, steps, sleep or saved game. Cloudflare does briefly process your IP address. The game runs on GitHub Pages."),
     ("'pv.web':'Het spel draait op GitHub Pages.", "'pv.web':'We tellen bezoeken met Cloudflare Web Analytics: de pagina, het land, het soort toestel en de site waar je vandaan komt. Dat gebruikt geen cookies. Om te zien waar nieuwe spelers stoppen, tellen we op dezelfde manier vier momenten van een nieuw spel: gestart, eerste gevecht gewonnen, kamer 5 gewonnen en kamer 10 gewonnen. We zien enkel totalen, niet wie het was. Het krijgt nooit je sport, stappen, slaap of bewaarde spel. Cloudflare verwerkt wel kort je IP-adres. Het spel draait op GitHub Pages."),
-    ('Last updated: 25 December 2026', 'Last updated: 29 December 2026'),
-    ('Laatst bijgewerkt: 25 december 2026', 'Laatst bijgewerkt: 29 december 2026'),
+    ('Last updated: 25 December 2026', 'Last updated: 30 December 2026'),
+    ('Laatst bijgewerkt: 25 december 2026', 'Laatst bijgewerkt: 30 december 2026'),
 ]
 for old, new in CHANGES:
     if old not in html and new not in html:
